@@ -1,0 +1,11 @@
+{
+  "routes": [
+    { "path": "/", "title": "Home" },
+    { "path": "/projects", "title": "Projects" },
+    { "path": "/projects/:slug", "title": "Project case study" },
+    { "path": "/videos/:slug", "title": "Video detail" },
+    { "path": "/about", "title": "About" },
+    { "path": "/music", "title": "Music" },
+    { "path": "/contact", "title": "Contact" }
+  ]
+}

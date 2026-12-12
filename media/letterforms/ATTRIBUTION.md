@@ -1,0 +1,1 @@
+3D greeting, notation and question outlines derived from Noto Serif CJK HK Regular, licensed under SIL Open Font License 1.1. The outlines are used as extruded mesh geometry. Font source: the local Ubuntu fonts-noto-cjk package. Full licence: OFL.txt.
